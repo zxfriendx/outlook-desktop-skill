@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Never commit mail, exports or saved attachments
+out/
+export/
+attachments/
+*.msg
+*.pst
+*.ost
